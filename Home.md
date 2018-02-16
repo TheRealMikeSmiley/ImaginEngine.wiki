@@ -1,0 +1,2 @@
+# Welcome to the ImaginEngine wiki!
+Hello, Welcome to our wiki for the ImaginEngine. On this wiki you will be able to find the definition of the project and what we hope to achieve as we develop the engine itself. Also on this page we will include tutorials for the engine itself with screen shots to ease the process of learning the engine. On the left side of the site you will be able to navigate to the different areas of the website. We hope you enjoy the engine as much as we do. Our engine will be able to provide a solid foundation for creating first person games 
