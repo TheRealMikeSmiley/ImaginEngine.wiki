@@ -1,8 +1,8 @@
 # Navigation
-[Home](https://github.com/Ldunkley/ImaginEngine-1/wiki)
+[Home](https://github.com/TheRealMikeSmiley/ImaginEngine/wiki)
 
-[Project Definition](https://github.com/Ldunkley/ImaginEngine-1/wiki/Project-Definition)
+[Project Definition](https://github.com/TheRealMikeSmiley/ImaginEngine/wiki/Project-Definition)
 
-[The Team](https://github.com/Ldunkley/ImaginEngine-1/wiki/The-Team)
+[The Team](https://github.com/TheRealMikeSmiley/ImaginEngine/wiki/The-Team)
 
-[Tutorials](https://github.com/Ldunkley/ImaginEngine-1/wiki/Tutorials)
+[Tutorials](https://github.com/TheRealMikeSmiley/ImaginEngine/wiki/Tutorials)
